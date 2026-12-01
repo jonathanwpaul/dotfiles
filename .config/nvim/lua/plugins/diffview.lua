@@ -39,7 +39,7 @@ return {
         },
         merge_tool = {
           -- Config for conflicted files in diff views during a merge or rebase.
-          layout = 'diff3_horizontal',
+          layout = 'diff4_mixed',
           disable_diagnostics = true, -- Temporarily disable diagnostics for diff buffers while in the view.
           winbar_info = true, -- See |diffview-config-view.x.winbar_info|
         },
@@ -58,7 +58,7 @@ return {
         },
         win_config = { -- See |diffview-config-win_config|
           position = 'left',
-          width = 35,
+          width = 25,
           win_opts = {},
         },
       },

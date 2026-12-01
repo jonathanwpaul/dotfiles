@@ -139,10 +139,10 @@ return {
         -- ['<C-n>'] = cmp.mapping.select_next_item(cmp_select),
         -- ['<expand>'] = cmp.mapping.confirm { select = true },
         ['<C-.'] = cmp.mapping.complete(),
+        ['<C-;'] = cmp.mapping.complete(),
       },
       sources = cmp.config.sources({
         { name = 'nvim_lsp', group_index = 1 },
-        { name = 'copilot', group_index = 2 },
         { name = 'luasnip', group_index = 3 }, -- For luasnip users.
       }, {
         { name = 'buffer' },
